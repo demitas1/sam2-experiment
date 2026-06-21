@@ -1,0 +1,25 @@
+# プロジェクト指示書（コミットしない方針）
+CLAUDE.md
+
+# Python 仮想環境（再生成可能）
+venv/
+
+# clone した SAM2 本体＋チェックポイント（外部リポジトリ・数百MB〜GB級）
+sam2/
+
+# 検証用の使い捨て出力
+out_masks_small/
+runs/wf_*/
+runs/frames/
+runs/output_masks/
+runs/final_masks/
+runs/overlay/
+
+# 入出力データ（動画・マスク・フレーム）
+*.mp4
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
